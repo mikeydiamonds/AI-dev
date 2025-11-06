@@ -1,0 +1,17 @@
+# AI Dev Starter Kit - Git Configuration
+
+# Option 1: Track everything (recommended for solo projects)
+# This setup tracks all PRDs and tasks in version control
+# to maintain a history of your feature planning
+
+# Option 2: Ignore generated artifacts (for shared projects)
+# Uncomment these lines if you want to keep workflow files
+# but ignore the generated PRDs and task lists:
+# .ai-dev/prd/*
+# .ai-dev/tasks/*
+# !.ai-dev/prd/.gitkeep
+# !.ai-dev/tasks/.gitkeep
+
+# Claude Code commands (optional)
+# Uncomment if you don't want to share Claude Code commands:
+# .claude/
